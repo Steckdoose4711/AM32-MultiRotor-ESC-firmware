@@ -16,14 +16,14 @@
 //#define AIKON20X20_F051
 //#define AIKONSINGLE_F051
 //#define FLYCOLOR_F051
-#define AM32REF_F051
+//#define AM32REF_F051
 //#define BLPWR_F051
 //#define HVFLYCOLOR_F051
 //#define FLASHHOBBY_F051
 //#define SEQURE_G071
 //#define RHINO80A_F051
 
-
+#define CUSTOM_DRV8311_G071
 
 //#define REF_F031
 //#define NEUTRON_G071
@@ -464,6 +464,18 @@
 #define MILLIVOLT_PER_AMP       20
 #define CURRENT_OFFSET          0
 #define HARDWARE_GROUP_G0_D
+#define SIXTY_FOUR_KB_MEMORY
+#endif
+
+#ifdef CUSTOM_DRV8311_G071
+#define FILE_NAME				"CUSTOM_DRV8311_G071"
+#define FIRMWARE_NAME  			 "DRV8311 ESC"
+#define DEAD_TIME               60
+#define MILLIVOLT_PER_AMP       40
+#define CURRENT_OFFSET          0
+#define TARGET_VOLTAGE_DIVIDER  30 // 20k upper, 10k lower = 3.0:1 ratio
+#define HARDWARE_GROUP_G0_A
+#define USE_SERIAL_TELEMETRY
 #define SIXTY_FOUR_KB_MEMORY
 #endif
 
